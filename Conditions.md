@@ -1,4 +1,4 @@
-List of all conditions as they appear in the Fusion menu:
+List of all conditions as they appear in the Fusion menu
 ---
 * On each object (sort loop)
 ---
