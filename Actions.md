@@ -1,5 +1,5 @@
-# List of actions as they appear in the Fusion menu
----
+## List of actions as they appear in the Fusion menu
+
 * Storages:
     * Clear
     * Copy to another storage
