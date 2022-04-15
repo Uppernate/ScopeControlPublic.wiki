@@ -1,4 +1,4 @@
-## List of actions as they appear in the Fusion menu
+## List of all actions as they appear in the Fusion menu
 
 * Storages:
     * Clear
