@@ -1,7 +1,7 @@
 ## ⚠️ All of the actions below are related to the _Storage_ functionality!
 Read about Storages here. See the [[full list of actions here|Actions]].
 
-⚠️ All actions below have an "ID" and "Name" versions. This just means that you can refer to a particular storage slot with an integer or a string. There are no limits to what integer you can use, unicode characters are allowed and string length is theoretically unlimited although using longer strings will slow the actions down.
+⚠️ All actions below have "ID" and "Name" versions. This just means that you can refer to a particular storage slot with an integer or a string. There are no limits to what integer you can use, unicode characters are allowed and string length is theoretically unlimited although using longer strings will slow the actions down.
 
 ## Clear
 Parameters: `Storage ID/Name`  
