@@ -13,7 +13,8 @@ All objects from the first given storage are added into the second. No other obj
 
 ## Loop through objects
 Parameters: `Storage ID/Name`, `Name of the for each loop to call`  
-Start a storage for each loop, iterating through all objects found in the given storage. This calls the Storages> On each object in storage>Any/ID/Name condition (not the built-in for each condition). 
+Start a storage for each loop, iterating through all objects found in the given storage. This calls the Storages> On each object in storage>Any/ID/Name condition (not the built-in for each condition).  
+⚠️ Take caution when placing other actions in the same event as this action, as it may break selection just like "Start fastloop" action would.
 
 ## Add all objects of type
 Parameters: `Storage ID/Name`, `Object type to add into storage`  
