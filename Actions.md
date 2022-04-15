@@ -1,5 +1,5 @@
-List of actions:
-
+# List of actions as they appear in the Fusion menu
+---
 * Storages:
     * Clear
     * Copy to another storage
@@ -11,7 +11,7 @@ List of actions:
     * Filter storage by selection
     * Add object by fixed value
     * Remove object by fixed value
-
+---
 * Sort and loop through objects:
     * Stop sort loop
     * Set sort loop index
@@ -28,7 +28,7 @@ List of actions:
         * Alterable string length
         * Alterable string
     * Ascending/Descending (By object key)
-
+---
 * Object type keys
     * Clear key
     * Add object type to key
